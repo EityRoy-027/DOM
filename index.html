@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Dom</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<script>
+    console.log("This is my first js code");
+</script>
+
+<body>
+    <header>
+        <main>
+            <h1>Welcome to my DOM
+            </h1>
+            <ul>
+                <li>
+                    Robi
+                </li>
+                <li>
+                    Kobi
+                </li>
+                <li>
+                    Nobi
+                </li>
+            </ul>
+        </main>
+    </header>
+    <p>html+css+js</p>
+    <button>start code from now</button>
+    <script src="js/index.js"></script>
+    <script>
+    //console.log("My first code=html+css+js");//
+    
+
+    const student={
+        name='Abul mia',
+        id:221,
+        study:function(subject){
+            console.log('studying subject:', subject );
+        }
+    }
+    //document.getElementsByTagName//
+    const liCollection=document.getElementsByTagName('li');
+    console.log(licollection);
+    
+
+    for(const li of liCollection){
+        console.log(li);
+        console.log(li.innerText);
+    }
+    //aall h1 tags//
+    const allHeadings=document.getElementsByTagName('h1');
+    for(const heading of allHeadings ){
+        console.log(heading.innerText)
+    }
+</script>
+</body>
+</html>
